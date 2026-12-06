@@ -1,5 +1,4 @@
-<img width="1112" height="763" alt="image" src="https://github.com/user-attachments/assets/099e745a-0a18-4eed-be4c-61957385993b" /># Codexxy-Games
-Various Games that i have buit in Python
+Various Games that I have buit in Python
 
 # 🎬 Whatcha Watchin' — Emoji Movie Guessing Game
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/55da5fba-c947-45b1-9640-84eb8d626745" />
