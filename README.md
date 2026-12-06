@@ -1,8 +1,8 @@
-# Codexxy-Games
+<img width="1112" height="763" alt="image" src="https://github.com/user-attachments/assets/099e745a-0a18-4eed-be4c-61957385993b" /># Codexxy-Games
 Various Games that i have buit in Python
 
 # 🎬 Whatcha Watchin' — Emoji Movie Guessing Game
-<img width="741" height="425" alt="image" src="https://github.com/user-attachments/assets/55da5fba-c947-45b1-9640-84eb8d626745" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/55da5fba-c947-45b1-9640-84eb8d626745" />
 
 
 An arcade-style desktop game built with **Python, Tkinter and Pygame**. Emojis flash up on a retro CRT screen and you have 45 seconds to guess the movie. Clear Easy, Medium and Hard to reach the end.
@@ -75,3 +75,8 @@ Add an entry to the `movie_data` dictionary in the script:
 ## Built with
 
 Python · Tkinter / ttk · Pygame (mixer)
+
+## All game files ( audiofiles required for the game to work are added in this drive folder )
+https://drive.google.com/drive/folders/1zzepdqlKMeS5ne_EglwlmCmAcJP8Ky6c?usp=drive_link
+
+
